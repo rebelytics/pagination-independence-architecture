@@ -2,6 +2,8 @@
 
 Open-source skill for **designing category and listing architecture so that a site's indexable value does not depend on paginated pages**, using demand-backed indexable subcategories as the alternative to deep pagination. Before pruning a class of URLs from the index, re-architect so the internal link graph no longer depends on them: pagination handling is the last step, not the first. The agent delivers a sequenced plan — audit → subcategory design → coverage verification → conditional pruning, rolled out per category — never a pagination directive as a standalone recommendation. Applies to e-commerce catalogues, editorial archives and directories. Load it into any MCP-capable AI agent (Claude, Cursor, Codex, n8n, etc.).
 
+Part of the [Open Skill Library](https://github.com/rebelytics/one-skill-to-rule-them-all/blob/main/OPEN-SKILL-LIBRARY.md), the open-source agent skills maintained with Task Observer.
+
 ## When it triggers
 
 When the user asks whether to noindex, canonicalise, block or prune paginated URLs (`?page=`, `?p=`, `/page/2/`); mentions pagination handling, page-2+ indexation, infinite scroll and crawlability, orphaned product or article pages, "products only reachable from page 7", crawl budget wasted on listing pages, thin or duplicate category pages, faceted navigation index bloat, or splitting a large category into subcategories. Also for "how do we cut paginated URLs without losing products" and listing-page taxonomy redesign for large catalogues.
