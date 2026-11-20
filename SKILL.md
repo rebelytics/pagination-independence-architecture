@@ -1,11 +1,11 @@
 ---
 name: pagination-independence-architecture
 description: "Design category and listing architecture so that a site's indexable value does not depend on paginated pages, using demand-backed indexable subcategories as the alternative to deep pagination. Load this skill when the user asks whether to noindex, canonicalise, block or prune paginated URLs (`?page=`, `?p=`, `/page/2/`); when they mention pagination handling, page-2+ indexation, infinite scroll and crawlability, orphaned product or article pages, \"products only reachable from page 7\", crawl budget wasted on listing pages, thin or duplicate category pages, faceted navigation index bloat, or splitting a large category into subcategories. Also load for \"how do we cut paginated URLs without losing products\" and listing-page taxonomy redesign for large catalogues. Applies to e-commerce catalogues, editorial archives and directories."
-version: 1.0.0
 license: CC-BY-4.0
 metadata:
   author: Eoghan Henn and contributors
   source: https://github.com/rebelytics/pagination-independence-architecture
+  version: "1.0.1"
 ---
 
 # Pagination-Independence Architecture
