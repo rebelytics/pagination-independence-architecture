@@ -1,11 +1,11 @@
 ---
 name: pagination-independence-architecture
-description: "Design category and listing architecture so that a site's indexable value does not depend on paginated pages, using demand-backed indexable subcategories as the alternative to deep pagination. Load this skill when the user asks whether to noindex, canonicalise, block or prune paginated URLs (`?page=`, `?p=`, `/page/2/`); when they mention pagination handling, page-2+ indexation, infinite scroll and crawlability, orphaned product or article pages, \"products only reachable from page 7\", crawl budget wasted on listing pages, thin or duplicate category pages, faceted navigation index bloat, or splitting a large category into subcategories. Also load for \"how do we cut paginated URLs without losing products\" and listing-page taxonomy redesign for large catalogues. Applies to e-commerce catalogues, editorial archives and directories."
+description: "Design category and listing architecture so that a site's indexable value does not depend on paginated pages, using demand-backed indexable subcategories as the alternative to deep pagination. Load this skill when the user asks whether to noindex, canonicalise, block or prune paginated URLs (`?page=`, `?p=`, `/page/2/`); when they mention pagination handling, page-2+ indexing, infinite scroll and crawlability, orphaned product or article pages, \"products only reachable from page 7\", crawl budget wasted on listing pages, thin or duplicate category pages, faceted navigation index bloat, or splitting a large category into subcategories. Also load for \"how do we cut paginated URLs without losing products\" and listing-page taxonomy redesign for large catalogues. Applies to e-commerce catalogues, editorial archives and directories."
 license: CC-BY-4.0
 metadata:
   author: Eoghan Henn and contributors
   source: https://github.com/rebelytics/pagination-independence-architecture
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # Pagination-Independence Architecture
@@ -272,7 +272,7 @@ Constraints every candidate subcategory must satisfy:
   concept: query at least the singular, the plural and the common qualified form and take the
   max before calling a term demand-less, and report which variant carried it.
 - **Above the floor.** A minimum item count, typically around six to eight, below which the page
-  is too thin to justify indexation. Set the floor explicitly with the user and record it.
+  is too thin to justify indexing. Set the floor explicitly with the user and record it.
 - **Below the ceiling.** Small enough that page 1 holds all or nearly all of its items. This is the
   binding constraint: derive the ceiling from the site's items-per-page setting, and **size the
   items-per-page lever before designing any subcategory** — from the earliest-page distribution
@@ -315,7 +315,7 @@ Recipes: `references/subcategory-sizing.md` ("Size the items-per-page lever"), w
 sections on pricing the lever, exact facet membership and set cover, and the demand gate.
 
 Also specify, per subcategory: URL, title and heading pattern, where it is linked from (parent
-category body, faceted navigation, breadcrumb), and its intended indexation state.
+category body, faceted navigation, breadcrumb), and its intended indexing state.
 
 Frame the upside explicitly when presenting: the new subcategories are a fresh ranking surface
 addressing mid-tail demand the main category never ranked for. This is offence as well as defence,
@@ -410,7 +410,7 @@ pruning ships on all of those domains together. Recipe: `references/pruning-evid
   that makes it final. It arrives in conversation looking like a tidy-up after link removal, or as
   the fix for the stranding risk of a robots block; it inherits none of that option's caution by
   default and deserves more. The escalation case that justifies it: a canonical-to-page-1
-  demonstrably ignored on URLs with long indexation history, after coverage is verified. Include
+  demonstrably ignored on URLs with long indexing history, after coverage is verified. Include
   the page-1 parameter variant (`?p=1`) in the redirect — a pure duplicate that is typically never
   linked. Two operational requirements travel with it:
   - **Sequencing inverts.** The redirect goes in *before* the internal links are removed, not
@@ -429,7 +429,7 @@ pruning ships on all of those domains together. Recipe: `references/pruning-evid
   and rel next/prev**, and verify it against the vendor's dated changelog or announcement rather
   than the documentation page alone — documentation pages are edited silently, changelogs carry
   dates. Record the date and source of what was checked in the deliverable.
-- Sequence the rollout: one or two categories first, monitor indexation and organic coverage of
+- Sequence the rollout: one or two categories first, monitor indexing and organic coverage of
   their items for a full crawl-and-index cycle, then extend. Define in advance what a regression
   looks like and what rolls it back.
 
