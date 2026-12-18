@@ -5,7 +5,7 @@ license: CC-BY-4.0
 metadata:
   author: Eoghan Henn and contributors
   source: https://github.com/rebelytics/pagination-independence-architecture
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Pagination-Independence Architecture
@@ -272,7 +272,9 @@ Constraints every candidate subcategory must satisfy:
   concept: query at least the singular, the plural and the common qualified form and take the
   max before calling a term demand-less, and report which variant carried it.
 - **Above the floor.** A minimum item count, typically around six to eight, below which the page
-  is too thin to justify indexing. Set the floor explicitly with the user and record it.
+  is too thin to justify indexing. Set the floor explicitly with the user and record it. Pages
+  generated one per entity from a dataset (authors, venues) take an occurrence floor instead:
+  `indexing-and-crawl-control/references/url-architecture.md`.
 - **Below the ceiling.** Small enough that page 1 holds all or nearly all of its items. This is the
   binding constraint: derive the ceiling from the site's items-per-page setting, and **size the
   items-per-page lever before designing any subcategory** — from the earliest-page distribution
